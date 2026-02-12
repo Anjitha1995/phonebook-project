@@ -1,0 +1,42 @@
+[
+    {
+        "name": "United States",
+        "code": "+1"
+    },
+    {
+        "name": "United Kingdom",
+        "code": "+44"
+    },
+    {
+        "name": "India",
+        "code": "+91"
+    },
+    {
+        "name": "Australia",
+        "code": "+61"
+    },
+    {
+        "name": "Canada",
+        "code": "+1"
+    },
+    {
+        "name": "Germany",
+        "code": "+49"
+    },
+    {
+        "name": "France",
+        "code": "+33"
+    },
+    {
+        "name": "United Arab Emirates",
+        "code": "+971"
+    },
+    {
+        "name": "Singapore",
+        "code": "+65"
+    },
+    {
+        "name": "Japan",
+        "code": "+81"
+    }
+]
